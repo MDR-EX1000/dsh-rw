@@ -72,7 +72,7 @@ describe.runIf(available)('installed Native bash output contract', () => {
   })
 
   it('captures the shipped definition and rejects the old missing-cwd DTO with its full validator', async () => {
-    expect(native.nativeVersion).toMatch(/^0\.2\.2(?:-|$)/)
+    expect(native.nativeVersion).toMatch(/^0\.3\.0(?:-|$)/)
     expect(native.executionAttempts).toBe(0)
     expect(native.outputSchema.oneOf).toHaveLength(3)
     const { value, text } = await valueFor({ command: 'pwd', description: 'Inspect mapped working directory' })

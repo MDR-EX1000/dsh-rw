@@ -20,6 +20,7 @@ const forbidden = () => { executionAttempts++; throw new Error('Native execution
 const ctx = {
   shell: { sandboxMode: undefined, execute: forbidden, resolve: forbidden },
   jobs: { start: forbidden },
+  execHosts: { define: () => async () => ({}) },
   systemPrompt: { section: () => () => {}, getSectionOrder: () => 0 },
   tools: { register: (tool) => { definition = tool; return () => {} } },
   get: (name) => name === 'jobs' ? ctx.jobs : undefined,

@@ -6,8 +6,8 @@
 
 Remote-SSH-style workspaces for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH).
 
-Version 0.4.6 supports DSH `0.1.2-rc.1` and `0.2.0-rc.2`, plus compatible later `0.1.x` / `0.2.x`
-releases.
+Version 2.1.0 adds support for DSH `0.3.0-rc.3` and its React 19 Web client. The declared
+compatibility ranges for earlier `0.1.x` / `0.2.x` releases remain in place.
 
 Pick an SSH host and a remote directory — that directory becomes a native DSH workspace, and the agent works **directly on the remote filesystem** through `rw_*` tools (SFTP/exec over a persistent ssh2 pool). No mirror, no sync: the remote is the single source of truth.
 

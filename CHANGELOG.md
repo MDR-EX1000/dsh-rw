@@ -3,6 +3,20 @@
 All notable changes to **dsh-rw**. Format follows [Keep a Changelog](https://keepachangelog.com/),
 versioning follows [SemVer](https://semver.org/).
 
+## 2.1.0 — 2026-12-16
+
+### Added — DSH 0.3.0 compatibility
+
+- Declares DSH `0.3.0-rc.3` in `engines.dsh` and the DSH peer dependency ranges, so the
+  desktop Web profile no longer skips the bundle as incompatible.
+- Drops the removed `@deepseek-ai/dsh-client-runtime` package from `dsh.client.inject`;
+  the client bundle still registers through `window.__ModuleLoader__.load` and publishes
+  the same `slots` / `locale` plugin on DSH 0.3.0.
+- Development dependencies and client type checking move to DSH `0.3.0-rc.3`, Cordis
+  `4.2.1`, React `19.3.1`, and `@types/react` `19.3`.
+- Updates the installed-Native bash contract fixture for the DSH 0.3.0 plugin's optional
+  `execHosts` injection while keeping the expected foreground/background result schema.
+
 ## 2.0.4 — 2026-11-26
 
 ### Fixed — remote I/O cancellation, deadlines and Native output contracts
